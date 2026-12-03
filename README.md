@@ -50,8 +50,23 @@ Here app.on(eeror) section is to tackle that if MongoDB is connected then we may
 - But problem is we make index.js complex... So better we write it in other file ad import in index.js
 
 - Mongoose return object so we can store it in variable so we cann check which server it connected and all..
+- When database is exported we have written async and await..So it means it returns promise which we can handle then...
 
 - dotenv we try to use it as early as possible in appliication so that iit can be available to all other files as well..
 
 -dot env right noow does not have import feature so we use it as experimental feature in package.json file in dev script..
+
+- We will need Cookie Parser
+- We will need CORS
+
+- Middeware mostly we do with app.use()
+Middleware checks in between req and response multiple things..
+Like whhether user is logged in or whhether user is admin
+
+(err,req,res,next) there are four elements not just req and res
+Here next is for middleware
+
+- Now db we will always call as we keep talking to database. So why not create a utiity for that
+
+- Even we do not need to remember entire sequence of error that how do we showcase it so there is Error class defined in Node js specifically for this...
 
